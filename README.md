@@ -1,16 +1,30 @@
-# React + Vite
+# 🚀 Employee Management System (EMS)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A **sleek, dark-themed dashboard** to manage employees and shifts effortlessly. Built with **React**, **Tailwind CSS**, and **Vite**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## React Compiler
+- **Admin Dashboard:** Quick overview of employees, shifts & working hours.
+- **Employee Dashboard:** View your assigned shifts in stylish cards.
+- **Employee Management:** Add, edit & delete employees with role assignments.
+- **Shift Management:** Create shifts with date, time, and location.
+- **Authentication:** Login, Sign up & Profile pages.
+- **Responsive Design:** Perfect on desktop, tablet, and mobile.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+React | Vite | Tailwind CSS | React Router DOM | Recharts | React Icons
+
+---
+
+## ⚡ Quick Start
+
+```bash
+git clone https://github.com/Mehwish-riaz/employee-management-system.git
+cd employee-management-system
+npm install
+npm run dev
