@@ -1,0 +1,31 @@
+{
+  "name": "employee-management-system",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "homepage": "https://mehwish-riaz.github.io/employee-management-system",
+
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.18",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "react-icons": "^5.5.0",
+    "react-router-dom": "^7.10.1",
+    "recharts": "^3.6.0",
+    "tailwindcss": "^4.1.18"
+  },
+
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.2",
+    "gh-pages": "^6.3.0",
+    "vite": "^7.3.0"
+  }
+}
