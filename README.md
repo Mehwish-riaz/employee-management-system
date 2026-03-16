@@ -51,6 +51,11 @@ https://employee-management-system-sage.vercel.app/
 
 
 ---
+## **Author**
+
+## **Mehwish Riaz**
+Software Engineering Student | Frontend Developer
+
 
 ## ⚡ Quick Start
 
@@ -60,7 +65,4 @@ cd employee-management-system
 npm install
 npm run dev
 
-## **Author**
 
-## **Mehwish Riaz**
-Software Engineering Student | Frontend Developer
