@@ -1,23 +1,54 @@
 # 🚀 Employee Management System (EMS)
 
-A **sleek, dark-themed dashboard** to manage employees and shifts effortlessly. Built with **React**, **Tailwind CSS**, and **Vite**.
+A modern and responsive **Employee Management System** built with **React, Tailwind CSS, and Vite**.  
+This project provides an intuitive dashboard for managing employees, assigning shifts, and monitoring work schedules with a clean **dark-blue themed UI**.
+
+🔗 **Live Preview:**  
+https://employee-management-system-sage.vercel.app/
 
 ---
 
-## ✨ Features
+# ✨ Features
 
-- **Admin Dashboard:** Quick overview of employees, shifts & working hours.
-- **Employee Dashboard:** View your assigned shifts in stylish cards.
-- **Employee Management:** Add, edit & delete employees with role assignments.
-- **Shift Management:** Create shifts with date, time, and location.
-- **Authentication:** Login, Sign up & Profile pages.
-- **Responsive Design:** Perfect on desktop, tablet, and mobile.
+### 📊 Admin Dashboard
+- Overview of **total employees, open shifts, and work hours**
+- Data visualization with **Recharts**
+
+### 👨‍💼 Employee Dashboard
+- View **assigned shifts**
+- Detailed **shift cards** with location, date, and time
+
+### 🧑‍💻 Employee Management
+- Add, edit, and delete employees
+- Assign roles such as **Full-Time, Part-Time, Contractor**
+
+### 🕒 Shift Management
+- Create and assign shifts
+- Date picker and time selection system
+- Location-based shift details
+
+### 🔐 Authentication System
+- **Login & Signup functionality**
+- Role-based access
+- Personal **Profile page**
+
+### 📱 Responsive Design
+- Fully responsive UI
+- Works smoothly on **desktop, tablet, and mobile devices**
 
 ---
 
-## 🛠 Tech Stack
+# 🛠 Tech Stack
 
-React | Vite | Tailwind CSS | React Router DOM | Recharts | React Icons
+| Technology | Purpose |
+|------------|---------|
+| **React** | Frontend UI development |
+| **Vite** | Fast development environment |
+| **Tailwind CSS** | Modern styling framework |
+| **React Router DOM** | Navigation & routing |
+| **React Icons** | UI icons |
+| **Recharts** | Dashboard charts |
+
 
 ---
 
@@ -28,3 +59,8 @@ git clone https://github.com/Mehwish-riaz/employee-management-system.git
 cd employee-management-system
 npm install
 npm run dev
+
+## **Author**
+
+## **Mehwish Riaz**
+Software Engineering Student | Frontend Developer
